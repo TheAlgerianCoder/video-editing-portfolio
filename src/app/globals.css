@@ -1,0 +1,46 @@
+@import "tailwindcss";
+
+@theme {
+  --color-background: #030303;
+  --color-foreground: #f5f5f5;
+  --color-muted: #0d0d0d;
+  --color-accent: #00f2fe;
+  --color-accent-dim: #005c66;
+}
+
+@layer base {
+  body {
+    background-color: var(--color-background);
+    color: var(--color-foreground);
+    font-family: ui-mono, SFMono-Regular, Menlo, Monaco, Consolas, monospace;
+    overflow-x: hidden;
+  }
+}
+
+/* Timeline playback simulation needle layout effect */
+@keyframes timelineScan {
+  0% { left: -5%; opacity: 0; }
+  10% { opacity: 0.4; }
+  90% { opacity: 0.4; }
+  100% { left: 105%; opacity: 0; }
+}
+
+.timeline-scanner {
+  position: absolute;
+  top: 0;
+  bottom: 0;
+  width: 1px;
+  background: linear-gradient(to bottom, transparent, #00f2fe, transparent);
+  box-shadow: 0 0 12px #00f2fe, 0 0 3px #00f2fe;
+  animation: timelineScan 8s cubic-bezier(0.2, 0.8, 0.2, 1) infinite;
+  pointer-events: none;
+  z-index: 1;
+}
+
+/* Cinematic micro-ease properties */
+.studio-curve {
+  transition: transform 0.5s cubic-bezier(0.16, 1, 0.3, 1), 
+              border-color 0.3s ease, 
+              box-shadow 0.3s ease, 
+              background-image 0.1s linear;
+}
