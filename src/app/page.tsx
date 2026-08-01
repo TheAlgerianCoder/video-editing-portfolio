@@ -31,41 +31,48 @@ export default function PremiumEditorialPortfolio() {
 
   const speedrampBgHookUrl = "/hero-loop.mp4";
 
-  // Streamable embed URLs without force-autoplay to prevent lag and double playback
+  // Streamable pure embed URLs (using /e/ format to bypass cookie popups)
   const projects = [
     {
       id: 1,
-      title: "Video UGC / Social Media",
-      subtitle: "Video ugc pour un createur de contenu sur les réseaux sociaux.",
-      videoUrl: "https://streamable.com/e/m9f972?loop=1",
+      title: "Maruderm",
+      subtitle: "Vidéo Pack Skincare pour la marque internationale Maruderm.",
+      videoUrl: "https://streamable.com/e/posxgo?loop=1",
       icon: <Smartphone className="w-4 h-4 text-orange-500" />
     },
     {
       id: 2,
-      title: "UGC Institutionnel & Médical",
-      subtitle: "Video UGC pour un dentiste",
-      videoUrl: "https://streamable.com/e/jllgal?loop=1",
+      title: "Glow me",
+      subtitle: "AD UGC & Témoignage pour la marque Glow me.",
+      videoUrl: "https://streamable.com/e/hhrb4o?loop=1",
       icon: <Smartphone className="w-4 h-4 text-orange-500" />
     },
     {
       id: 3,
-      title: "Video Cosmétique pour la marque internationale Maruderm",
-      subtitle: "Une video promotionnelle pour la marque Maruderm.",
-      videoUrl: "https://streamable.com/e/7me0qx?loop=1",
+      title: "Celanie Bio",
+      subtitle: "Une video promotionnelle pour la marque le masque cheveux Celanie Bio.",
+      videoUrl: "https://streamable.com/e/i4q23h?loop=1",
       icon: <ShieldCheck className="w-4 h-4 text-orange-500" />
     },
     {
       id: 4,
-      title: "Video pour la marque espagnole Chauss Kids",
-      subtitle: "Une video promotionnelle pour la marque Chauss Kids.",
-      videoUrl: "https://streamable.com/e/ljen8r?loop=1",
+      title: "Burn Mode",
+      subtitle: "Une video promotionnelle pour le produit Burn Mode.",
+      videoUrl: "https://streamable.com/e/vxwis6?loop=1",
       icon: <Smartphone className="w-4 h-4 text-orange-500" />
     },
     {
       id: 5,
-      title: "Video Cosmétique pour la marque internationale Maruderm",
-      subtitle: "Video promotionnelle pour la marque Maruderm.",
-      videoUrl: "https://streamable.com/e/q6ud0j?loop=1",
+      title: "Dentavia",
+      subtitle: "Video promotionnelle pour la marque Dentavia teeth whitenning.",
+      videoUrl: "https://streamable.com/e/s8kyba?loop=1",
+      icon: <Compass className="w-4 h-4 text-orange-500" />
+    },
+    {
+      id: 6,
+      title: "Bio Power",
+      subtitle: "Video promotionnelle pour la marque Bio Power Compliment alimentaire.",
+      videoUrl: "https://streamable.com/e/lqfo3f?loop=1",
       icon: <Compass className="w-4 h-4 text-orange-500" />
     }
   ];
@@ -363,12 +370,13 @@ function ProjectCard({ project, index }: { project: any, index: number }) {
         onClick={togglePlay}
       >
         {isEmbed ? (
-          /* CLEAN STREAMABLE EMBED - Direct native interaction */
+          /* CLEAN STREAMABLE EMBED - Direct native interaction without cookies/scrollbars */
           <iframe
             src={project.videoUrl}
-            className="w-full h-full border-0 rounded-xl"
+            className="w-full h-full border-0 rounded-xl overflow-hidden"
             allow="autoplay; fullscreen; picture-in-picture"
             allowFullScreen
+            scrolling="no"
           />
         ) : (
           /* LOCAL HTML5 MP4 VIDEO PLAYER FALLBACK */
