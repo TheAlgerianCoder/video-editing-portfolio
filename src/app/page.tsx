@@ -31,50 +31,35 @@ export default function PremiumEditorialPortfolio() {
 
   const speedrampBgHookUrl = "/hero-loop.mp4";
 
-  // Streamable pure embed URLs (using /e/ format to bypass cookie popups)
   const projects = [
     {
       id: 1,
       title: "Maruderm",
       subtitle: "Vidéo Pack Skincare pour la marque internationale Maruderm.",
-      videoUrl: "https://streamable.com/e/posxgo?loop=1",
+      videoUrl: "https://streamable.com/e/4nsylh?loop=1",
       icon: <Smartphone className="w-4 h-4 text-orange-500" />
     },
     {
       id: 2,
       title: "Glow me",
       subtitle: "AD UGC & Témoignage pour la marque Glow me.",
-      videoUrl: "https://streamable.com/e/hhrb4o?loop=1",
+      videoUrl: "https://streamable.com/e/m9f972?loop=1",
       icon: <Smartphone className="w-4 h-4 text-orange-500" />
     },
     {
       id: 3,
       title: "Celanie Bio",
       subtitle: "Une video promotionnelle pour la marque le masque cheveux Celanie Bio.",
-      videoUrl: "https://streamable.com/e/i4q23h?loop=1",
+      videoUrl: "https://streamable.com/e/ljen8r?loop=1",
       icon: <ShieldCheck className="w-4 h-4 text-orange-500" />
     },
     {
       id: 4,
       title: "Burn Mode",
       subtitle: "Une video promotionnelle pour le produit Burn Mode.",
-      videoUrl: "https://streamable.com/e/vxwis6?loop=1",
+      videoUrl: "https://streamable.com/e/7me0qx?loop=1",
       icon: <Smartphone className="w-4 h-4 text-orange-500" />
     },
-    {
-      id: 5,
-      title: "Dentavia",
-      subtitle: "Video promotionnelle pour la marque Dentavia teeth whitenning.",
-      videoUrl: "https://streamable.com/e/s8kyba?loop=1",
-      icon: <Compass className="w-4 h-4 text-orange-500" />
-    },
-    {
-      id: 6,
-      title: "Bio Power",
-      subtitle: "Video promotionnelle pour la marque Bio Power Compliment alimentaire.",
-      videoUrl: "https://streamable.com/e/lqfo3f?loop=1",
-      icon: <Compass className="w-4 h-4 text-orange-500" />
-    }
   ];
 
   return (
