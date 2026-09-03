@@ -34,30 +34,30 @@ export default function PremiumEditorialPortfolio() {
   const projects = [
     {
       id: 1,
-      title: "Maruderm",
-      subtitle: "Vidéo Pack Skincare pour la marque internationale Maruderm.",
+      title: "Prestige Promotion",
+      subtitle: "Vidéo Promotionnelle pour des appartements dans la promotion prestige.",
       videoUrl: "https://streamable.com/e/4nsylh?loop=1",
       icon: <Smartphone className="w-4 h-4 text-orange-500" />
     },
     {
       id: 2,
-      title: "Glow me",
-      subtitle: "AD UGC & Témoignage pour la marque Glow me.",
+      title: "Video talking head",
+      subtitle: "Vidéo de type talking head pour une campagne de marketing.",
       videoUrl: "https://streamable.com/e/m9f972?loop=1",
       icon: <Smartphone className="w-4 h-4 text-orange-500" />
     },
     {
       id: 3,
-      title: "Celanie Bio",
-      subtitle: "Une video promotionnelle pour la marque le masque cheveux Celanie Bio.",
-      videoUrl: "https://streamable.com/e/ljen8r?loop=1",
+      title: "Maruderm Cosmétiques",
+      subtitle: "Vidéo promotionnelle pour la marque Maruderm Cosmétiques.",
+      videoUrl: "https://streamable.com/e/7me0qx?loop=1",
       icon: <ShieldCheck className="w-4 h-4 text-orange-500" />
     },
     {
       id: 4,
-      title: "Burn Mode",
-      subtitle: "Une video promotionnelle pour le produit Burn Mode.",
-      videoUrl: "https://streamable.com/e/7me0qx?loop=1",
+      title: "Shoes Kids",
+      subtitle: "Shooting et montage d'une vidéo promotionnelle pour une marque de chaussures pour enfants.",
+      videoUrl: "https://streamable.com/e/ljen8r?loop=1",
       icon: <Smartphone className="w-4 h-4 text-orange-500" />
     },
   ];
